@@ -1,0 +1,141 @@
+{
+  "name": "COBOL to PySpark - txn batch aggregation",
+  "expected_path": "examples/cobol_to_pyspark/data/expected_cobol_output.csv",
+  "actual_path": "examples/cobol_to_pyspark/output/pyspark_output.csv",
+  "primary_key": [
+    "branch_code",
+    "account_id"
+  ],
+  "tolerance": "0",
+  "expected_rows": 130,
+  "actual_rows": 130,
+  "mismatched_cells": 0,
+  "checks": [
+    {
+      "name": "Row count",
+      "passed": true,
+      "detail": "expected=130 actual=130"
+    },
+    {
+      "name": "Schema & column presence",
+      "passed": true,
+      "detail": "11 columns; missing=none extra=none order_match=True"
+    },
+    {
+      "name": "Per-column null counts",
+      "passed": true,
+      "detail": "11 columns compared, 4 expected nulls; differences=none"
+    },
+    {
+      "name": "Numeric sum / min / max (tolerance)",
+      "passed": true,
+      "detail": "7 measure columns, tolerance=0; failing=none"
+    },
+    {
+      "name": "Primary-key integrity",
+      "passed": true,
+      "detail": "PK=(branch_code, account_id); duplicates expected=0 actual=0; missing_in_actual=0 unexpected_in_actual=0"
+    },
+    {
+      "name": "Row-by-row PK diff",
+      "passed": true,
+      "detail": "130 rows x 11 columns = 1430 cells compared; mismatched_cells=0"
+    }
+  ],
+  "numeric_profile": {
+    "txn_count": {
+      "expected": {
+        "sum": "1000",
+        "min": "2",
+        "max": "15"
+      },
+      "actual": {
+        "sum": "1000",
+        "min": "2",
+        "max": "15"
+      },
+      "match": true
+    },
+    "posted_count": {
+      "expected": {
+        "sum": "934",
+        "min": "0",
+        "max": "15"
+      },
+      "actual": {
+        "sum": "934",
+        "min": "0",
+        "max": "15"
+      },
+      "match": true
+    },
+    "rejected_count": {
+      "expected": {
+        "sum": "66",
+        "min": "0",
+        "max": "13"
+      },
+      "actual": {
+        "sum": "66",
+        "min": "0",
+        "max": "13"
+      },
+      "match": true
+    },
+    "total_credits": {
+      "expected": {
+        "sum": "132069283.55",
+        "min": "0.00",
+        "max": "21008886.26"
+      },
+      "actual": {
+        "sum": "132069283.55",
+        "min": "0.00",
+        "max": "21008886.26"
+      },
+      "match": true
+    },
+    "total_debits": {
+      "expected": {
+        "sum": "238301256.24",
+        "min": "0.00",
+        "max": "46079382.55"
+      },
+      "actual": {
+        "sum": "238301256.24",
+        "min": "0.00",
+        "max": "46079382.55"
+      },
+      "match": true
+    },
+    "total_reversals": {
+      "expected": {
+        "sum": "-372165.76",
+        "min": "-41592.24",
+        "max": "4996.45"
+      },
+      "actual": {
+        "sum": "-372165.76",
+        "min": "-41592.24",
+        "max": "4996.45"
+      },
+      "match": true
+    },
+    "net_amount": {
+      "expected": {
+        "sum": "-106604138.45",
+        "min": "-45023573.02",
+        "max": "19575948.78"
+      },
+      "actual": {
+        "sum": "-106604138.45",
+        "min": "-45023573.02",
+        "max": "19575948.78"
+      },
+      "match": true
+    }
+  },
+  "sample_diffs": [],
+  "generated_at": "2026-12-11T10:36:26+00:00",
+  "status": "PASS"
+}

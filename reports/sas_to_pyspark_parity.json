@@ -1,0 +1,168 @@
+{
+  "name": "SAS to PySpark - loan risk summary",
+  "expected_path": "examples/sas_to_pyspark/data/expected_sas_output.csv",
+  "actual_path": "examples/sas_to_pyspark/output/pyspark_output.csv",
+  "primary_key": [
+    "region",
+    "product_type",
+    "dq_bucket"
+  ],
+  "tolerance": "0",
+  "expected_rows": 70,
+  "actual_rows": 70,
+  "mismatched_cells": 0,
+  "checks": [
+    {
+      "name": "Row count",
+      "passed": true,
+      "detail": "expected=70 actual=70"
+    },
+    {
+      "name": "Schema & column presence",
+      "passed": true,
+      "detail": "12 columns; missing=none extra=none order_match=True"
+    },
+    {
+      "name": "Per-column null counts",
+      "passed": true,
+      "detail": "12 columns compared, 0 expected nulls; differences=none"
+    },
+    {
+      "name": "Numeric sum / min / max (tolerance)",
+      "passed": true,
+      "detail": "9 measure columns, tolerance=0; failing=none"
+    },
+    {
+      "name": "Primary-key integrity",
+      "passed": true,
+      "detail": "PK=(region, product_type, dq_bucket); duplicates expected=0 actual=0; missing_in_actual=0 unexpected_in_actual=0"
+    },
+    {
+      "name": "Row-by-row PK diff",
+      "passed": true,
+      "detail": "70 rows x 12 columns = 840 cells compared; mismatched_cells=0"
+    }
+  ],
+  "numeric_profile": {
+    "loan_count": {
+      "expected": {
+        "sum": "467",
+        "min": "1",
+        "max": "38"
+      },
+      "actual": {
+        "sum": "467",
+        "min": "1",
+        "max": "38"
+      },
+      "match": true
+    },
+    "total_principal": {
+      "expected": {
+        "sum": "509499125.84",
+        "min": "34077.85",
+        "max": "78537657.83"
+      },
+      "actual": {
+        "sum": "509499125.84",
+        "min": "34077.85",
+        "max": "78537657.83"
+      },
+      "match": true
+    },
+    "total_due": {
+      "expected": {
+        "sum": "93388000.64",
+        "min": "10816.58",
+        "max": "7575238.87"
+      },
+      "actual": {
+        "sum": "93388000.64",
+        "min": "10816.58",
+        "max": "7575238.87"
+      },
+      "match": true
+    },
+    "total_paid": {
+      "expected": {
+        "sum": "89364942.30",
+        "min": "0.00",
+        "max": "7575238.87"
+      },
+      "actual": {
+        "sum": "89364942.30",
+        "min": "0.00",
+        "max": "7575238.87"
+      },
+      "match": true
+    },
+    "total_outstanding": {
+      "expected": {
+        "sum": "420953641.72",
+        "min": "0.00",
+        "max": "71825169.46"
+      },
+      "actual": {
+        "sum": "420953641.72",
+        "min": "0.00",
+        "max": "71825169.46"
+      },
+      "match": true
+    },
+    "avg_credit_score": {
+      "expected": {
+        "sum": "51321.15",
+        "min": "579.00",
+        "max": "858.00"
+      },
+      "actual": {
+        "sum": "51321.15",
+        "min": "579.00",
+        "max": "858.00"
+      },
+      "match": true
+    },
+    "worst_dpd": {
+      "expected": {
+        "sum": "5666",
+        "min": "0",
+        "max": "350"
+      },
+      "actual": {
+        "sum": "5666",
+        "min": "0",
+        "max": "350"
+      },
+      "match": true
+    },
+    "missed_installments": {
+      "expected": {
+        "sum": "222",
+        "min": "0",
+        "max": "19"
+      },
+      "actual": {
+        "sum": "222",
+        "min": "0",
+        "max": "19"
+      },
+      "match": true
+    },
+    "collection_rate": {
+      "expected": {
+        "sum": "59.5792",
+        "min": "0.0000",
+        "max": "1.0000"
+      },
+      "actual": {
+        "sum": "59.5792",
+        "min": "0.0000",
+        "max": "1.0000"
+      },
+      "match": true
+    }
+  },
+  "sample_diffs": [],
+  "generated_at": "2026-12-11T10:36:26+00:00",
+  "status": "PASS"
+}

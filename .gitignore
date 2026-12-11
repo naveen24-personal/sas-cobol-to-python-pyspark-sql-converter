@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Generated run outputs (regenerate with ./run_all.sh)
+examples/*/output/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
