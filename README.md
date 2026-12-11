@@ -156,4 +156,6 @@ All data is **synthetic** (seeded and reproducible) and contains no client or pe
 2. **Scale-out:** run the migration program on a weekly retainer, with a parity gate in CI for every converted job.
 3. **Targets:** Databricks, AWS EMR/Glue, GCP Dataproc, Azure Synapse/Fabric, or on-prem Spark.
 
-*Contact: add your email, LinkedIn and Upwork links here.*
+
+**Contact:** [vadisanaveen005@gmail.com](mailto:vadisanaveen005@gmail.com)
+
